@@ -1,4 +1,4 @@
 feature1
-feature2
+feature2 + bugfix
 feature3
-feature4 + hello world
+feature4 + hello world + bugfix
